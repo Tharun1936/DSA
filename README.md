@@ -6,6 +6,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Tharun1936/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/Tharun1936/DSA/tree/master/0020-valid-parentheses) |
+| [3894-traffic-signal-color](https://github.com/Tharun1936/DSA/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -48,6 +49,7 @@
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Tharun1936/DSA/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Tharun1936/DSA/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/Tharun1936/DSA/tree/master/3536-maximum-product-of-two-digits) |
+| [3894-traffic-signal-color](https://github.com/Tharun1936/DSA/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -56,6 +58,7 @@
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/Tharun1936/DSA/tree/master/0735-asteroid-collision) |
+| [3894-traffic-signal-color](https://github.com/Tharun1936/DSA/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
