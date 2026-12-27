@@ -25,6 +25,7 @@
 | [0496-next-greater-element-i](https://github.com/Tharun1936/DSA/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/Tharun1936/DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Tharun1936/DSA/tree/master/0739-daily-temperatures) |
+| [0994-rotting-oranges](https://github.com/Tharun1936/DSA/tree/master/0994-rotting-oranges) |
 | [1052-grumpy-bookstore-owner](https://github.com/Tharun1936/DSA/tree/master/1052-grumpy-bookstore-owner) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Tharun1936/DSA/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Tharun1936/DSA/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -93,6 +94,7 @@
 |  |
 | ------- |
 | [0841-keys-and-rooms](https://github.com/Tharun1936/DSA/tree/master/0841-keys-and-rooms) |
+| [0994-rotting-oranges](https://github.com/Tharun1936/DSA/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Tharun1936/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
@@ -103,4 +105,8 @@
 | ------- |
 | [0841-keys-and-rooms](https://github.com/Tharun1936/DSA/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Tharun1936/DSA/tree/master/1971-find-if-path-exists-in-graph) |
+## Matrix
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/Tharun1936/DSA/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
