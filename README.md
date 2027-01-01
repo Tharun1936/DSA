@@ -27,6 +27,7 @@
 | [0496-next-greater-element-i](https://github.com/Tharun1936/DSA/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/Tharun1936/DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Tharun1936/DSA/tree/master/0739-daily-temperatures) |
+| [0845-longest-mountain-in-array](https://github.com/Tharun1936/DSA/tree/master/0845-longest-mountain-in-array) |
 | [0994-rotting-oranges](https://github.com/Tharun1936/DSA/tree/master/0994-rotting-oranges) |
 | [1052-grumpy-bookstore-owner](https://github.com/Tharun1936/DSA/tree/master/1052-grumpy-bookstore-owner) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Tharun1936/DSA/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -76,6 +77,7 @@
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Tharun1936/DSA/tree/master/0055-jump-game) |
+| [0845-longest-mountain-in-array](https://github.com/Tharun1936/DSA/tree/master/0845-longest-mountain-in-array) |
 ## Greedy
 |  |
 | ------- |
@@ -121,5 +123,10 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Tharun1936/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0845-longest-mountain-in-array](https://github.com/Tharun1936/DSA/tree/master/0845-longest-mountain-in-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Tharun1936/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+## Enumeration
+|  |
+| ------- |
+| [0845-longest-mountain-in-array](https://github.com/Tharun1936/DSA/tree/master/0845-longest-mountain-in-array) |
 <!---LeetCode Topics End-->
